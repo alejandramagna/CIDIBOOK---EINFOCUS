@@ -8,4 +8,4 @@ Las apps de la suite AGZ cargan estas imágenes directamente desde aquí. Por es
 
 Si cambias el nombre de este repositorio o de sus archivos, o los mueves de carpeta, las apps dejan de mostrarlos. Para agregar material nuevo, súbelo con un nombre nuevo y no reemplaces los que ya están en uso.
 
-Prof. Alejandra García Ziehe · Centro de Idiomas UACh
+Alejandra García Ziehe
